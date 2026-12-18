@@ -35,5 +35,7 @@ Desenvolvedor back-end com experiência prática em **microsserviços e APIs RES
 
 ### 📊 GitHub
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=joaovsilva18&theme=dark&show_icons=true&count_private=true)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=joaovsilva18&theme=dark&layout=compact&count_private=true)
+### 📊 GitHub
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=JoaoVSilva-Devv&theme=dark&show_icons=true&count_private=true)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoVSilva-Devv&theme=dark&layout=compact&count_private=true)
